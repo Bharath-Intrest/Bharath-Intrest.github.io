@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fafc"/>
+      <stop offset="100%" style="stop-color:#e2e8f0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" rx="8"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#f59e0b" stroke-width="2" rx="4" stroke-dasharray="8,4"/>
+  <rect x="40" y="40" width="720" height="520" fill="white" rx="4"/>
+  <!-- Header line -->
+  <rect x="40" y="40" width="720" height="6" fill="#f59e0b" rx="3"/>
+  <!-- Icon circle -->
+  <circle cx="400" cy="180" r="50" fill="#f59e0b" opacity="0.1"/>
+  <text x="400" y="195" font-family="Inter, Arial, sans-serif" font-size="36" fill="#f59e0b" text-anchor="middle" font-weight="bold">✓</text>
+  <!-- Type label -->
+  <text x="400" y="260" font-family="Inter, Arial, sans-serif" font-size="13" fill="#f59e0b" text-anchor="middle" letter-spacing="3" font-weight="600">DIGIFLASH WINNER</text>
+  <!-- Title -->
+  <text x="400" y="310" font-family="Inter, Arial, sans-serif" font-size="22" fill="#1e293b" text-anchor="middle" font-weight="700">Return of the Coder — Python</text>
+  <!-- Divider -->
+  <line x1="300" y1="340" x2="500" y2="340" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+  <!-- Name -->
+  <text x="400" y="385" font-family="Inter, Arial, sans-serif" font-size="18" fill="#475569" text-anchor="middle">Awarded to</text>
+  <text x="400" y="420" font-family="Inter, Arial, sans-serif" font-size="24" fill="#1e293b" text-anchor="middle" font-weight="700">Bharath G</text>
+  <!-- Placeholder note -->
+  <text x="400" y="500" font-family="Inter, Arial, sans-serif" font-size="12" fill="#94a3b8" text-anchor="middle" font-style="italic">Placeholder — replace with actual certificate image</text>
+</svg>
